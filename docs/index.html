@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator PPh Badan</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Kalkulator PPh Badan (Simulasi)</h1>
+      <p class="hint">Masukkan estimasi laba kena pajak untuk simulasi awal.</p>
+
+      <label for="laba">Laba Kena Pajak (Rp)</label>
+      <input id="laba" type="number" min="0" step="1000000" placeholder="contoh: 500000000" />
+
+      <label for="tarif">Tarif Simulasi (%)</label>
+      <input id="tarif" type="number" min="0" max="100" step="0.5" value="22" />
+
+      <button id="hitung" type="button">Hitung</button>
+
+      <section class="hasil" aria-live="polite">
+        <div>Estimasi PPh: <strong id="output">Rp 0</strong></div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
